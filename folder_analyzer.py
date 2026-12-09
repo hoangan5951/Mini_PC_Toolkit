@@ -18,7 +18,7 @@ def phan_tich(duong_dan):
                 tong_dung_luong += os.path.getsize(duong_dan_file)
                 tong_file += 1
             except OSError:
-                continue
+                continue 
             
     return tong_file, tong_dung_luong
 

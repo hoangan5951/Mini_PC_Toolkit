@@ -90,7 +90,7 @@ def hien_thi_hieu_nang(khung):
             nhan,
             height=14,
             bg='#30343F',
-            highlightthickness=0
+            highlightthickness=0 
         )
         thanh.pack(fill='x', padx=15, pady=5)
 

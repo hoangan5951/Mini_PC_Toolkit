@@ -10,7 +10,7 @@ def lay_thong_tin():
         ),
         "CPU": platform.processor(),
         "Kiến trúc": platform.architecture()[0],
-        "Phiên bản Python": platform.python_version(),
+        "Phiên bản Python": platform.python_version()
     }
 
     return thong_tin

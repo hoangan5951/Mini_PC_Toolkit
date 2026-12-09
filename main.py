@@ -187,7 +187,7 @@ def hien_thi_noi_dung(tieu_de, mo_ta):
             nhan.pack(fill='x', pady=5)
             
             nhan_ten = tk.Label(
-                nhan, 
+                nhan,
                 text=ten, 
                 font=('Segoe UI', 11, 'bold'), 
                 bg='#20232B', 

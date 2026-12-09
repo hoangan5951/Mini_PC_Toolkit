@@ -28,5 +28,5 @@ def trang_thai_he_thong():
     return{
         'Thời gian hoạt động': thoi_gian_hoat_dong(),
         'Tình trạng pin': pin(),
-        'Thời gian hiện tại': thoi_gian_hien_tai()
+        'Thời gian hiện tại': thoi_gian_hien_tai() 
     }
